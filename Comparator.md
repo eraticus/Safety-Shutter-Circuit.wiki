@@ -4,4 +4,4 @@ The calculation of the voltage level depends upon the current level that the sci
 
 Alternatively, we can set the feedback network to output a specific voltage, such as that output by a good quality reference, and use a reference directly as an input to the comparator.
 
-The output of the comparator should be open drain, in order to interface with the latch, which will have multiple inputs.
+The output of the comparator should be open drain, in order to interface with the latch, which will have multiple inputs. If the output is not open drain, then we can use a 74HC14 chip as an open drain interface.
