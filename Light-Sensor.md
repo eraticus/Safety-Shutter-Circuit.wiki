@@ -8,4 +8,4 @@ The [application note AN951](http://ww1.microchip.com/downloads/en/AppNotes/0095
 
 Using a double op amp design to increase gain might be inevitable. Perhaps the transimpedance stage done with a low current bias op amp, to reduce error due to I(bias)*R(feedback), followed a low voltage offset op amp, like a chopper amp, if required to get the voltage to within reasonable levels for an ADC stage.
 
-The [Microchip 6001](http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf) series of op amps have extremely low bias current, measured in the pico amps, and very low bias voltage. they might be good candidates.
+The [Microchip 6001](http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf) series of op amps have extremely low bias current, measured in the pico amps, and very low bias voltage. they might be good candidates for the transimpedance amplifier stage.
