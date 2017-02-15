@@ -4,7 +4,7 @@ Light impressed upon a photodiode produces a (basically) proportional current, a
 
 Since our feedback resistor(s) will be large, we also need to place a cap in parallel with the feedback network to reduce Johnston noise to a minimum. This will create a time constant that we need to minimize to order to maximize the speed of the sensor.
 
-The application note from Microchip AN951 has an excellent discussion on the design of a transimpedance op amp circuit design. Need to go over the math for the sensor and the amplifier candidates to see if a) The design can be made stable and b) calculate the capacitor value for the feedback network.
+The [application note AN951](http://ww1.microchip.com/downloads/en/AppNotes/00951a.pdf)  from Microchip has an excellent discussion on the design of a transimpedance op amp circuit design. Need to go over the math for the sensor and the amplifier candidates to see if a) The design can be made stable and b) calculate the capacitor value for the feedback network.
 
 Using a double op amp design to increase gain might be inevitable. Perhaps the transimpedance stage done with a low current bias op amp, to reduce error due to I(bias)*R(feedback), followed a low voltage offset op amp, like a chopper amp, if required to get the voltage to within reasonable levels for an ADC stage.
 
