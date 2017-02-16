@@ -6,6 +6,8 @@ Since our feedback resistor(s) will be large, we also need to place a cap in par
 
 The [application note AN951](http://ww1.microchip.com/downloads/en/AppNotes/00951a.pdf)  from Microchip has an excellent discussion on the design of a transimpedance op amp circuit design. Need to go over the math for the sensor and the amplifier candidates to see if a) The design can be made stable and b) calculate the capacitor value for the feedback network.
 
+Another excellent candidate op amp is the [LM662](http://www.ti.com/lit/ds/symlink/lmc662.pdf) from Texas Instruments. It has an extremely low bias current. Furthermore, the datasheet has a lot of good tips about reducing leakage on the board. Worth reading.
+
 Using a double op amp design to increase gain might be inevitable. Perhaps the transimpedance stage done with a low current bias op amp, to reduce error due to I(bias)*R(feedback), followed a low voltage offset op amp, like a chopper amp, if required to get the voltage to within reasonable levels for an ADC stage.
 
 The [Microchip 6001](http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf) series of op amps have extremely low bias current, measured in the pico amps, and very low bias voltage. they might be good candidates for the transimpedance amplifier stage. I originally thought that the Vbias was causing problems, not thinking that the bias current was being multiplied by a very big feedback resistor.
