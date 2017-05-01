@@ -16,3 +16,4 @@ The power requirements of this circuit will quite low. One or two milliamps at m
 If we only care about closing the shutter, then only the first output is important.
 If we would like to monitor the values at the sensors, then we also need line 2.
 If we want to know what the threshold value is, or set the threshold value, then we need line 3.
+
