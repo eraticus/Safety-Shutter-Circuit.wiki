@@ -1,4 +1,4 @@
-# The Light Sensor Implementation
+
 ## Op Amp Circuit
 A light striking an infrared photodiode is will produce a current. This current is then converted to an analog voltage proportional to the current via a transimpedance amplifier circuit. The gain (V/I) can be adjusted via the feedback resistor, which has been initially set to 10MOhms. There is a capacitor in parallel with the feedback diode to stabilize the amplifier, which also acts as a low pass filter.
 
