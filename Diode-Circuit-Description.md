@@ -14,3 +14,6 @@ Power supplied by the ADC circuit is reduced to 5V via an on board linear regula
 1) Sensor Output: analog voltage directly from the op amp circuit. Proportional to the IR flux on the diode.
 
 1) Threshold Output: Voltage set by the potentiometer.
+
+##Schematic
+[Schematic](blob/master/Sensor%20Board%20v2.pdf)
