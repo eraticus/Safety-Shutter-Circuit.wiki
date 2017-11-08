@@ -1,6 +1,7 @@
 The Diode circuit consists of three parts:
 - photodiode with transimpedance amplifier circuit
 - comparator
+
 It has two tunables:
 - threshold voltage, controlled by an 11 turn pot
 - gain, set by soldering a 1206 feedback resistor. Initial value is 10MOhm
