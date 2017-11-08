@@ -6,15 +6,11 @@ A light striking an infrared photodiode is converted to an analog voltage propor
 An 11 turn potentiometer is placed between the 5V rail and ground to produce an adjustable "threshold" voltage. This voltage is then compared to the output of the op amp circuit with an op amp comparator. With the op amp circuit's output higher than the threshold voltage, the fault line goes low. Otherwise it is at 5V.
 
 ## Power
-Power is supplied by the ADC circuit.
+Power supplied by the ADC circuit is reduced to 5V via an on board linear regulator.
 
 ## The sensor delivers these values
-1) Fault Output, which indicates of the sensor is seeing too much light.
+1) Fault Output: 5V means the op amp output is below threshold. 0V means the op amp output is above threshold.
 
-1) Sensor Output, which is an analog voltage proportional to the light flux upon the photodiode
+1) Sensor Output: analog voltage directly from the op amp circuit. Proportional to the IR flux on the diode.
 
-1) Threshold Output, which is the threshold voltage set by the potentiometer.
-
-If we only care about closing the shutter, then only the first output is important.
-If we would like to monitor the values at the sensors, then we also need line 2.
-If we want to know what the threshold value is, or set the threshold value, then we need line 3.
+1) Threshold Output: Voltage set by the potentiometer.
