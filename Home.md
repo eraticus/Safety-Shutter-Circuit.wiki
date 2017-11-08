@@ -7,4 +7,4 @@ The shutter will have these subsystems
 * ADC to convert light level analog voltages to binary representation.
 * communication via RS-232 to LANTRONIX EDS16PR terminal server.
 
-[x](Safety-Shutter-Overview)
+[Safety Shutter Overview](Safety-Shutter-Overview)
