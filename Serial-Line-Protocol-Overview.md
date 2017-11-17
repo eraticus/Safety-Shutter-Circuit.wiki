@@ -1,6 +1,6 @@
 The protocol that is used between the Shutter circuit and the CN Shutter Controller is simple and human readable. It is conducted over RS232 9600 8-1-NONE serial with no hardware handshaking (3 wire).
 
-There are five commands. These commands do not take arguments, are case insensitive, and (for human convenience) do not require the entire word be spelled out. For instance "O", is enough to open the shutter.
+There are six commands. These commands do not take arguments, are case insensitive, and (for human convenience) do not require the entire word to be spelled out. For instance "O", is enough to open the shutter.
 
 These commands are:
  * STATUS --
